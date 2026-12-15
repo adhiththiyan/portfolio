@@ -12,11 +12,12 @@ export const HERO = {
   roles: [
     "Full-Stack Software Engineer",
     "React.js / Next.js Developer",
+    "Node.js / Express.js Backend Engineer",
     "FastAPI Backend Engineer",
   ],
   headline: "Building Full-Stack\nWeb Apps",
-  bio: "2+ years shipping React.js & Next.js interfaces — scalable architecture, real-time data via SSE, FastAPI backends, and polished UX across the web.",
-  cta: { primary: "Contact Me", secondary: "View My Work" },
+  bio: "3 years building production web apps — React.js & Next.js frontends, Node.js/Express.js and FastAPI backends, PostgreSQL, and real-time features via SSE.",
+  cta: { primary: "Contact me", secondary: "View my work" },
   links: {
     linkedin: "https://www.linkedin.com/in/adhithiyan-s-735851267",
     github:   "https://github.com/adhiththiyan",
@@ -29,29 +30,29 @@ export const HERO = {
 export const ABOUT = {
   badge:   "About Me",
   heading: "Turning Ideas Into Working Software",
-  bio:     "I'm Adhithiyan S, a Full-Stack Software Engineer with 2+ years of experience designing and building end-to-end web and mobile applications using React.js, Next.js, React Native, Python, FastAPI, and PostgreSQL.",
+  bio:     "I'm Adhithiyan S, a Full-Stack Software Engineer with 3 years of experience building web applications with React, Next.js, Node.js, Express.js, Python, FastAPI, and PostgreSQL.",
   bioSecondary:
-    "Experienced in real-time features via SSE, cross-platform mobile development, and production-grade auth systems — with a strong focus on clean, maintainable code across AI, fintech, and investment products.",
+    "I work across the stack — frontend architecture, backend services, REST APIs, database design, and authentication — on production platforms for AI, fintech, and investment products, with a focus on clean, maintainable, well-tested code.",
 
   profile: [
-    { label: "Experience",  value: "2+ Years" },
+    { label: "Experience",  value: "3 Years" },
     { label: "Education",   value: "Bachelor of Computer Application" },
     { label: "Role",        value: "Software Engineer" },
-    { label: "Location",    value: "Coimbatore, India" },
+    { label: "Where to Find Me",    value: "Coimbatore, India" },
     { label: "Email",       value: "adhithiyan.sg@gmail.com" },
-    { label: "Phone",       value: "+91 9566853297" },
+    { label: "Call Me At",       value: "+91 9566853297" },
   ],
 
   stats: [
-    { value: "2+", label: "Years Exp." },
-    { value: "5+", label: "Products"   },
+    { value: "3",  label: "Years Exp." },
+    { value: "6",  label: "Products"   },
     { value: "2",  label: "Companies"  },
   ],
 
   skills: [
     { name: "React.js / Next.js",      level: 92 },
-    { name: "React Native",            level: 60 },
     { name: "TypeScript / JavaScript", level: 88 },
+    { name: "Node.js / Express.js",    level: 85 },
     { name: "FastAPI / Python",        level: 78 },
     { name: "PostgreSQL / SQL",        level: 72 },
     { name: "Tailwind CSS",            level: 90 },
@@ -75,10 +76,11 @@ export const EXPERIENCE = {
       type:    "Full-Time",
       current: true,
       points: [
-        "Developed full-stack and frontend-focused web and mobile applications using React.js, Next.js, React Native, and FastAPI across multiple AI-driven and fintech products.",
-        "Designed and implemented RESTful APIs, database models, and authentication systems using Python, FastAPI, and PostgreSQL.",
-        "Built scalable, production-ready frontend architectures with reusable components, optimized state management, and real-time data integration.",
-        "Collaborated across cross-functional teams to deliver features spanning web, mobile, and admin platforms.",
+        "Developed full-stack web applications with React.js, Next.js, Node.js, Express.js, and FastAPI for AI-driven and fintech products.",
+        "Built and maintained Node.js and Express.js backend services, including REST APIs, middleware, authentication, and business logic.",
+        "Designed database models and APIs with Python, FastAPI, and PostgreSQL for several client platforms.",
+        "Set up frontend architecture with reusable components, clear state management, and real-time data integration.",
+        "Worked with cross-functional teams to ship features across web apps and admin portals, improving feature parity and performance.",
       ],
     },
     {
@@ -88,8 +90,8 @@ export const EXPERIENCE = {
       type:    "Internship",
       current: false,
       points: [
-        "Built full-stack features for internal products including a meeting application and Chrome extensions.",
-        "Used React.js for frontend development and Python/FastAPI for backend services.",
+        "Built features for internal products, including a meeting application and Chrome extensions.",
+        "Used React.js on the frontend and Python/FastAPI on the backend.",
       ],
     },
   ],
@@ -100,88 +102,65 @@ export const EXPERIENCE = {
 export const PROJECTS = {
   badge:       "Selected Work",
   heading:     "Projects I've Built & Shipped",
-  description: "From no-code AI agent platforms and AI-powered proposal automation to multi-agent investment tools and real-time fintech platforms.",
+  description: "From food safety recall management and medical-device ERP to multi-agent investment tools and real-time fintech platforms.",
 
   items: [
     {
-      category:    "AI Platform · ThinkLoop",
-      title:       "No-Code AI Agent Platform",
+      category:    "Food Safety · SQFI",
+      title:       "SQFI Recall Management",
       points: [
-        "Designed and implemented the frontend architecture for a no-code AI agent platform using Next.js and React.",
-        "Built real-time chatbot streaming via Server-Sent Events (SSE).",
-        "Integrated external tools through MCP servers.",
+        "Designed the frontend architecture and worked as a full-stack developer on a food safety recall platform.",
+        "Followed a spec-driven development approach.",
+        "Built role-based workflows for recall reporting, case management, user management, and notifications.",
       ],
-      tags:        ["Next.js", "React", "SSE", "MCP", "TypeScript"],
+      tags:        ["React", "Next.js", "FastAPI", "PostgreSQL"],
+    },
+    {
+      category:    "ERP · Regworks",
+      title:       "Medical Products Manufacturing ERP",
+      points: [
+        "Worked as a full-stack developer on an ERP for a medical-device manufacturer.",
+        "Built the purchase-to-production flow with multi-stage role-based approvals, inventory, and quality control.",
+        "Implemented JWT authentication, module-level access control, and audit trails.",
+      ],
+      tags:        ["React", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Google Cloud"],
     },
     {
       category:    "Investment · Stock Analysis",
       title:       "Multi-Agent AI Investment Platform",
       points: [
-        "Architected cross-platform Investor Desk and Signals features using React.js, Next.js, and React Native.",
-        "Shared stock signals, filtering, and thesis reporting across web and mobile.",
-        "Implemented Firebase auth and admin approval workflows.",
+        "Built Investor Desk and Signals features for stock signals, filtering, and thesis reporting.",
+        "Implemented Firebase authentication and admin approval workflows.",
       ],
-      tags:        ["React.js", "Next.js", "React Native", "Firebase", "FastAPI"],
+      tags:        ["React.js", "Next.js", "Firebase"],
     },
     {
       category:    "FinTech · Transient AI",
       title:       "Portfolio Management Platform",
       points: [
-        "Designed and developed interactive, scalable user interfaces using React.js and Next.js with clean architecture and reusable components.",
-        "Integrated Microsoft Azure AD authentication for secure login and session handling.",
-        "Implemented Role-Based Access Control (RBAC) to structure user permissions.",
-        "Integrated real-time stock market data from third-party APIs to power live portfolio tracking and performance insights.",
-        "Collaborated closely with FastAPI backend engineers for seamless data exchange.",
+        "Developed frontend features that show real-time stock market data in interactive charts.",
+        "Implemented role-based access control across the application.",
       ],
-      tags:        ["React.js", "Next.js", "Azure AD", "RBAC", "FastAPI"],
-    },
-    {
-      category:    "FinTech · Tickerlens",
-      title:       "Stock Market Analysis Platform",
-      points: [
-        "Developed and maintained a full-stack stock market analysis platform using Next.js, React.js, FastAPI, and PostgreSQL.",
-        "Delivered real-time market insights by integrating live data from the TrueData market data provider.",
-        "Built and enhanced RESTful APIs supporting real-time stock data processing, user management, and authentication across web, mobile, and backend services.",
-        "Worked within a monorepo architecture spanning the main web app, an internal admin portal, and shared modules for consistency across projects.",
-        "Collaborated on the React Native mobile app, integrating the same backend APIs and business logic for feature parity across platforms.",
-      ],
-      tags:        ["Next.js", "React.js", "FastAPI", "PostgreSQL", "React Native"],
-    },
-    {
-      category:    "AI Platform · Proposal Generator",
-      title:       "AI-Powered Proposal Generation Platform",
-      points: [
-        "Developed and maintained an AI-powered proposal generation platform using Next.js, TypeScript, FastAPI, and PostgreSQL.",
-        "Automated client proposal creation from RFP documents.",
-        "Built responsive, production-grade UIs for proposal creation, review, knowledge base management, and organization settings.",
-        "Integrated FastAPI backend APIs for authentication, proposal workflows, document management, AI generation, and export.",
-        "Implemented real-time generation progress via Server-Sent Events (SSE).",
-        "Contributed to an AI-powered RAG workflow spanning knowledge base retrieval, section generation, inline editing, and document export.",
-        "Built role-based functionality for organization admins and members with secure, org-level data isolation.",
-      ],
-      tags:        ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "RAG"],
+      tags:        ["React.js", "Next.js", "RBAC"],
     },
     {
       category:    "Full-Stack · Stelvio",
-      title:       "Service Booking Platform",
+      title:       "Service Request Platform",
       points: [
-        "Developed a scalable, service-based web application from scratch using React.js, Next.js, FastAPI, Python, and PostgreSQL.",
-        "Enabled users to browse services and submit requests through a responsive, intuitive interface.",
-        "Designed RESTful APIs with request validation, business logic, and database integration.",
-        "Optimized PostgreSQL schemas and queries for performance and reliability.",
-        "Built a comprehensive admin portal for managing services, customers, and bookings with full CRUD functionality and RBAC.",
-        "Implemented secure authentication and reliable API communication with proper validation and error handling.",
+        "Designed the frontend architecture for a service request web app with separate customer and admin apps.",
+        "Built dynamic service listings and request flows for customers.",
+        "Built an admin app to manage services, bookings, and customer data.",
       ],
-      tags:        ["React.js", "Next.js", "FastAPI", "PostgreSQL", "RBAC"],
+      tags:        ["Next.js", "Material UI", "FastAPI"],
     },
     {
-      category:    "Full-Stack",
-      title:       "Project Management System",
+      category:    "Component Library · Twixt UI",
+      title:       "Internal UI Component Library",
       points: [
-        "Built a full-stack project management platform — Next.js/React.js frontend and Python/FastAPI/PostgreSQL backend.",
-        "Implemented RESTful APIs, database models, authentication, and task management functionality.",
+        "Contributed to a private, reusable React component library used across internal products.",
+        "Maintained its Storybook documentation.",
       ],
-      tags:        ["Next.js", "FastAPI", "PostgreSQL", "Python", "REST APIs"],
+      tags:        ["React", "Storybook"],
     },
   ],
 } as const;
@@ -191,24 +170,24 @@ export const PROJECTS = {
 export const SERVICES = {
   badge:       "Services",
   heading:     "What Can I Do For You?",
-  description: "From frontend to backend, web to mobile — here's how I can help bring your product to life.",
+  description: "From frontend to backend — here's how I can help bring your product to life.",
 
   items: [
     {
       title:       "Full-Stack Web Development",
-      description: "End-to-end web applications using Next.js and React.js on the frontend, paired with FastAPI and PostgreSQL on the backend — from RESTful APIs and authentication to polished, responsive UIs.",
+      description: "End-to-end web applications using Next.js and React.js on the frontend, paired with Node.js/Express.js or FastAPI and PostgreSQL on the backend — from RESTful APIs and authentication to polished, responsive UIs.",
     },
     {
-      title:       "Cross-Platform Mobile Apps",
-      description: "Building shared codebases for web and mobile using React Native — delivering consistent UX and feature parity across platforms with a single unified architecture.",
+      title:       "Node.js & Express.js Backends",
+      description: "Building Node.js and Express.js services — REST APIs, middleware, JWT authentication, and business logic — backed by PostgreSQL and deployed on Google Cloud.",
     },
     {
       title:       "Real-Time & AI-Driven Systems",
-      description: "Streaming chatbot interfaces via Server-Sent Events (SSE), no-code AI agent platforms with MCP integrations, and multi-agent investment tools that work at production scale.",
+      description: "Live data interfaces via Server-Sent Events (SSE), real-time charts, and multi-agent investment tools that work at production scale.",
     },
     {
       title:       "API Design & Backend Engineering",
-      description: "Designing clean RESTful APIs, database schemas, and auth systems using FastAPI and Python — including RBAC, Firebase Auth, and session management for production apps.",
+      description: "Designing clean RESTful APIs, database schemas, and auth systems using Node.js/Express.js, FastAPI, and Python — including RBAC, JWT, Firebase Auth, and audit trails for production apps.",
     },
     {
       title:       "UI Architecture & Component Systems",
@@ -227,7 +206,7 @@ export const FOOTER = {
 
   contact: [
     { label: "Where to Find Me", value: "Coimbatore, India",          href: null },
-    { label: "Email Me At",      value: "adhithiyan.sg@gmail.com",    href: "mailto:adhithiyan.sg@gmail.com" },
-    { label: "Call Me At",       value: "+91 9566853297",             href: "tel:+919566853297" },
+    { label: "Email Me At", value: "adhithiyan.sg@gmail.com",    href: "mailto:adhithiyan.sg@gmail.com" },
+    { label: "Call Me At", value: "+91 9566853297",             href: "tel:+919566853297" },
   ],
 } as const;

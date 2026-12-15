@@ -75,7 +75,7 @@ export const Navigation = ({ navLinks }: { navLinks: NavLink[] }) => {
                     </div>
 
                     {/* Desktop Navigation */}
-                    <nav className="hidden md:block">
+                    <nav className="hidden lg:block">
                         <motion.ul
                             initial={{ opacity: 0, y: -10 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -115,7 +115,7 @@ export const Navigation = ({ navLinks }: { navLinks: NavLink[] }) => {
                     <motion.div
                         initial={{ opacity: 0, x: 20 }}
                         animate={{ opacity: 1, x: 0 }}
-                        className="hidden md:flex items-center gap-3"
+                        className="hidden lg:flex items-center gap-3"
                     >
                         <ThemeToggle />
                         <Button
@@ -131,7 +131,7 @@ export const Navigation = ({ navLinks }: { navLinks: NavLink[] }) => {
                     </motion.div>
 
                     {/* Mobile: theme toggle + hamburger */}
-                    <div className="md:hidden flex items-center gap-2">
+                    <div className="lg:hidden flex items-center gap-2">
                         <ThemeToggle />
                         <button
                             onClick={() => setIsOpen(!isOpen)}
@@ -150,7 +150,7 @@ export const Navigation = ({ navLinks }: { navLinks: NavLink[] }) => {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
-                        className="md:hidden bg-background border-b border-border overflow-hidden"
+                        className="lg:hidden bg-background border-b border-border overflow-hidden"
                     >
                         <div className="px-4 py-4 space-y-2">
                             {navLinks.map((link, index) => {

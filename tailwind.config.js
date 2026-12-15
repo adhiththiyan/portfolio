@@ -31,6 +31,7 @@ module.exports = {
           foreground: "hsl(var(--card-foreground))",
         },
         border: "hsl(var(--border))",
+        "accent-ink": "hsl(var(--accent-ink))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         destructive: {

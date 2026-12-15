@@ -13,8 +13,8 @@
   --background: 220 33% 4%;
   --foreground: 220 25% 90%;
 
-  --primary: 225 4% 79%;
-  --primary-foreground: 220 33% 4%;
+  --primary: 199 89% 62%;
+  --primary-foreground: 220 40% 6%;
 
   --secondary: 220 15% 10%;
   --secondary-foreground: 220 25% 90%;
@@ -33,7 +33,10 @@
 
   --border: 210 5% 12%;
   --input: 220 15% 14%;
-  --ring: 225 4% 79%;
+  --ring: 199 89% 62%;
+  --grad-a: 199 92% 64%;
+  --grad-b: 168 78% 52%;
+  --accent-ink: 199 89% 68%;
 
   --destructive: 3 100% 85%;
   --destructive-foreground: 3 100% 21%;
@@ -48,8 +51,8 @@
   --foreground: 224 28% 13%;
 
   /* Deep slate buttons / focus — mirrors dark theme’s restrained gray primary */
-  --primary: 224 24% 13%;
-  --primary-foreground: 210 40% 98%;
+  --primary: 201 90% 38%;
+  --primary-foreground: 0 0% 100%;
 
   --secondary: 220 16% 92%;
   --secondary-foreground: 224 26% 14%;
@@ -68,7 +71,10 @@
 
   --border: 220 13% 86%;
   --input: 220 14% 89%;
-  --ring: 224 24% 13%;
+  --ring: 201 90% 38%;
+  --grad-a: 203 92% 36%;
+  --grad-b: 172 80% 30%;
+  --accent-ink: 201 90% 32%;
 
   --destructive: 0 72% 46%;
   --destructive-foreground: 0 0% 98%;
@@ -100,7 +106,7 @@ body {
 
 @layer base {
   body {
-    @apply bg-background text-foreground text-sm;
+    @apply bg-background text-foreground text-base;
   }
   html {
     @apply font-sans;
@@ -149,4 +155,71 @@ body {
   pointer-events: none;
   z-index: 0;
   filter: blur(100px);
+}
+
+/* ── Polish layer ─────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 3px;
+}
+
+/* Linked cards lift 2px; text links draw an underline */
+.lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.lift:hover {
+  transform: translateY(-2px);
+  border-color: hsl(var(--primary) / 0.45);
+  box-shadow: 0 18px 40px -24px hsl(var(--primary) / 0.45);
+}
+
+.link-draw {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.3s ease;
+}
+.link-draw:hover, .link-draw:focus-visible { background-size: 100% 1px; }
+
+/* ── Gradient button ───────────────────────────────────────────── */
+.btn-gradient {
+  background-image: linear-gradient(120deg, hsl(var(--grad-a)), hsl(var(--grad-b)), hsl(var(--grad-a)));
+  background-size: 220% 100%;
+  background-position: 0% 50%;
+  box-shadow: 0 10px 30px -14px hsl(var(--grad-a) / 0.7);
+  transition: background-position 0.6s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+.btn-gradient:hover {
+  background-position: 100% 50%;
+  box-shadow: 0 14px 36px -12px hsl(var(--grad-b) / 0.75);
+}
+.light .btn-gradient { color: #fff; }
+
+/* ── SVG + ambient motion ──────────────────────────────────────── */
+@keyframes flow { to { stroke-dashoffset: -24; } }
+@keyframes node-pulse {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.04); }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+.flow-line { stroke-dasharray: 4 8; animation: flow 1.4s linear infinite; }
+.node-ring { transform-box: fill-box; transform-origin: center; animation: node-pulse 3.2s ease-in-out infinite; }
+.marquee-track { animation: marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+.icon-tile {
+  background-image: linear-gradient(135deg, hsl(var(--grad-a)), hsl(var(--grad-b)));
+  transition: transform 0.3s ease;
+}
+.lift:hover .icon-tile { transform: rotate(-6deg) scale(1.08); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .packet { display: none; }
 }
