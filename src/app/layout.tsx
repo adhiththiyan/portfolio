@@ -18,7 +18,7 @@ const dmSerif = DM_Serif_Display({
 export const metadata: Metadata = {
   title: "Adhithiyan S — Software Engineer",
   description:
-    "Portfolio of Adhithiyan S., a Full-Stack Software Engineer building web and mobile applications with React.js, Next.js, React Native, and FastAPI.",
+    "Portfolio of Adhithiyan S., a Full-Stack Software Engineer building web applications with React.js, Next.js, Node.js, Express.js, and FastAPI.",
 };
 
 export default function RootLayout({

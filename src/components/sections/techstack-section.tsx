@@ -17,11 +17,10 @@ const tools: {
   {
     category: "Frontend Development",
     accent: "blue",
-    blurb: "Cross-platform UI frameworks and component-driven architecture.",
+    blurb: "Modern UI frameworks and component-driven architecture.",
     icon: Layers2,
     items: [
-      { name: "Next.js" }, { name: "React.js" }, { name: "React Native" },
-      { name: "TypeScript" }, { name: "JavaScript (ES6+)" }, { name: "Tailwind CSS" },
+      { name: "Next.js" }, { name: "React.js" }, { name: "TypeScript" }, { name: "JavaScript (ES6+)" }, { name: "Tailwind CSS" },
     ],
   },
   {
@@ -30,8 +29,9 @@ const tools: {
     blurb: "Server-side logic, database design, and real-time integrations.",
     icon: Server,
     items: [
-      { name: "FastAPI" }, { name: "Python" }, { name: "PostgreSQL" },
-      { name: "RESTful API Design" }, { name: "Server-Sent Events (SSE)" }, { name: "SQL" },
+      { name: "Node.js" }, { name: "Express.js" }, { name: "FastAPI" },
+      { name: "Python" }, { name: "PostgreSQL" }, { name: "RESTful API Design" },
+      { name: "SQL" }, { name: "Server-Sent Events (SSE)" },
     ],
   },
   {
@@ -41,7 +41,7 @@ const tools: {
     icon: ShieldCheck,
     items: [
       { name: "Firebase Auth" }, { name: "Firebase Analytics" },
-      { name: "RBAC" }, { name: "Docker" }, { name: "CI/CD Workflows" },
+      { name: "JWT" }, { name: "Google Cloud" }, { name: "RBAC" }, { name: "Docker" }, { name: "CI/CD Workflows" },
     ],
   },
   {
@@ -51,7 +51,7 @@ const tools: {
     icon: Boxes,
     items: [
       { name: "TanStack Query" }, { name: "Git" }, { name: "GitHub" },
-      { name: "Postman" }, { name: "VS Code" }, { name: "Storybook" },
+      { name: "Jira" }, { name: "Postman" }, { name: "Storybook" },
     ],
   },
 ];
@@ -171,7 +171,7 @@ export function TechStackSection({ id }: { id?: string }) {
           <SectionHeader
             badge="My Arsenal"
             title="Tools & Technologies I Work With"
-            description="The languages, frameworks, and tools I use to architect scalable full-stack web and mobile applications."
+            description="The languages, frameworks, and tools I use to architect scalable full-stack web applications."
           />
         </div>
 

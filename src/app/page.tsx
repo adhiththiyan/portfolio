@@ -1,6 +1,6 @@
 import { Navigation, Footer } from "@/components/layout";
 import type { NavLink } from "@/components/layout/navigation";
-import { HeroSection, AboutSection, ExperienceSection, ProjectSection, ServicesSection } from "@/components/sections";
+import { HeroSection, AboutSection, ExperienceSection, ProjectSection, ServicesSection, TechMarquee } from "@/components/sections";
 
 const SECTION_IDS = {
   home:       "home",
@@ -24,6 +24,7 @@ export default function Home() {
       <Navigation navLinks={navLinks} />
       <main className="grow">
         <HeroSection       id={SECTION_IDS.home} />
+        <TechMarquee />
         <AboutSection      id={SECTION_IDS.about} />
         <ExperienceSection id={SECTION_IDS.experience} />
         <ProjectSection    id={SECTION_IDS.projects} />
