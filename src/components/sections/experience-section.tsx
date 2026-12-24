@@ -1,17 +1,20 @@
+import { Reveal } from "@/components/ui/reveal";
 import { EXPERIENCE } from "@/data/portfolio";
 
 export function ExperienceSection({ id }: { id?: string }) {
   return (
     <section id={id} className="py-24 md:py-32 border-t border-border bg-background">
       <div className="max-w-6xl mx-auto px-6">
-        <p className="text-sm font-medium text-accent-ink mb-4">{EXPERIENCE.badge}</p>
-        <h2 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-4">
-          {EXPERIENCE.heading}
-        </h2>
-        <p className="text-base text-muted-foreground max-w-xl mb-14">{EXPERIENCE.bio}</p>
+        <Reveal>
+          <p className="text-sm font-medium text-accent-ink mb-4">{EXPERIENCE.badge}</p>
+          <h2 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-4">
+            {EXPERIENCE.heading}
+          </h2>
+          <p className="text-base text-muted-foreground max-w-xl mb-14">{EXPERIENCE.bio}</p>
+        </Reveal>
 
         <ol className="relative space-y-6 border-l border-border pl-5 sm:pl-8">
-          {EXPERIENCE.items.map((exp) => (
+          {EXPERIENCE.items.map((exp, idx) => (
             <li key={exp.company} className="relative">
               <span
                 aria-hidden
@@ -19,6 +22,7 @@ export function ExperienceSection({ id }: { id?: string }) {
                   exp.current ? "border-primary shadow-[0_0_0_4px_hsl(var(--primary)/0.18)]" : "border-border"
                 }`}
               />
+              <Reveal delay={idx * 0.1}>
               <div className="lift rounded-2xl border border-border bg-card p-5 sm:p-7">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
@@ -46,6 +50,7 @@ export function ExperienceSection({ id }: { id?: string }) {
                   ))}
                 </ul>
               </div>
+              </Reveal>
             </li>
           ))}
         </ol>

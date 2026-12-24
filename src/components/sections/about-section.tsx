@@ -1,5 +1,6 @@
 "use client";
 
+import { Reveal } from "@/components/ui/reveal";
 import { motion } from "framer-motion";
 import { ABOUT } from "@/data/portfolio";
 
@@ -25,14 +26,16 @@ export function AboutSection({ id }: { id?: string }) {
   return (
     <section id={id} className="py-24 md:py-32 border-t border-border bg-background">
       <div className="max-w-6xl mx-auto px-6">
-        <p className="text-sm font-medium text-accent-ink mb-4">{ABOUT.badge}</p>
-        <h2 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-16">
-          {ABOUT.heading}
-        </h2>
+        <Reveal>
+          <p className="text-sm font-medium text-accent-ink mb-4">{ABOUT.badge}</p>
+          <h2 className="font-heading text-4xl md:text-5xl text-foreground leading-tight mb-16">
+            {ABOUT.heading}
+          </h2>
+        </Reveal>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           {/* Profile */}
-          <div className="space-y-8">
+          <Reveal className="space-y-8">
             <div className="space-y-3">
               <p className="text-base text-foreground/90 leading-relaxed">{ABOUT.bio}</p>
               <p className="text-base text-muted-foreground leading-relaxed">{ABOUT.bioSecondary}</p>
@@ -48,24 +51,26 @@ export function AboutSection({ id }: { id?: string }) {
             </dl>
 
             <div className="grid grid-cols-3 gap-4">
-              {ABOUT.stats.map((s) => (
-                <div key={s.label} className="lift rounded-2xl border border-border bg-card p-5">
-                  <p className="font-heading text-4xl text-accent-ink">{s.value}</p>
-                  <p className="text-sm text-muted-foreground mt-1">{s.label}</p>
-                </div>
+              {ABOUT.stats.map((s, i) => (
+                <Reveal key={s.label} delay={0.15 + i * 0.1} y={16}>
+                  <div className="lift rounded-2xl border border-border bg-card p-5">
+                    <p className="font-heading text-4xl text-accent-ink">{s.value}</p>
+                    <p className="text-sm text-muted-foreground mt-1">{s.label}</p>
+                  </div>
+                </Reveal>
               ))}
             </div>
-          </div>
+          </Reveal>
 
           {/* Skills */}
-          <div>
+          <Reveal delay={0.1}>
             <h3 className="font-heading text-xl text-foreground mb-6">Skills</h3>
             <div className="space-y-5">
               {ABOUT.skills.map((skill, i) => (
                 <SkillBar key={skill.name} name={skill.name} level={skill.level} index={i} />
               ))}
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>
